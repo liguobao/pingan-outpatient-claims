@@ -1,0 +1,4 @@
+interface:
+  display_name: "平安乐健康 · 多医院门诊理赔"
+  short_description: "按医院和院区整理门诊资料，跨来源核对重复票据，办理平安乐健康理赔"
+  default_prompt: "用 $pingan-outpatient-claims 核对本保险期内各医院未申请的门诊票据，先列明细和未覆盖范围。"
